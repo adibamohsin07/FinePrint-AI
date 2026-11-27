@@ -1,0 +1,6 @@
+{
+  "name": "FinePrint",
+  "description": "Understand what you're agreeing to. An AI-ready document intelligence platform that helps everyday users understand contracts, terms, and policies in plain English.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
